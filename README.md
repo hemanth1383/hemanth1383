@@ -2,7 +2,7 @@
 
 **Cyber Security Engineer**
 
-I secure cloud and identity environments with 3+ years of hands-on security experience across cloud security (AWS, Terraform, OPA), IAM and access governance (SailPoint IdentityIQ, Okta, Entra ID), SIEM and detection engineering (Splunk, Microsoft Sentinel, Sigma), and vulnerability management (Qualys, Tenable). My work focuses on automating security controls, tightening access, and turning scanner and log data into clear, prioritized action.
+I focus on cloud security (AWS, Terraform, OPA), IAM and access governance (SailPoint IdentityIQ, Okta, Entra ID), SIEM and detection engineering (Splunk, Microsoft Sentinel, Sigma), and vulnerability management (Qualys, Tenable) — building practical tools that automate security controls, tighten access, and turn scanner and log data into clear, prioritized action.
 
 ## Featured Projects
 
@@ -19,8 +19,3 @@ I secure cloud and identity environments with 3+ years of hands-on security expe
 | IAM & Access Governance | SailPoint IdentityIQ, Okta, Microsoft Entra ID, RBAC/SoD |
 | Detection & Response | Splunk, Microsoft Sentinel, KQL, Sigma, MITRE ATT&CK |
 | Vulnerability & GRC | Qualys, Tenable, ISO 27001, NIST CSF, Python, Bash |
-
-## Credentials
-
-- CompTIA Security+
-- M.S. in Cybersecurity, New York Institute of Technology (NYIT)
